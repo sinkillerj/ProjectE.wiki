@@ -1,19 +1,21 @@
-# ** **  // Name of the contents. Should match page name.
-![]()  // Image of block/Item
-//White space
-**Vanilla EMC = **  // Default EMC of said item.
-//White space
-### Crafting Recipe  // Crafting recipe header
-![]()  // Image of crafting recipe
-//White space
-### What it does  //Simple explanation of what it will do One per line
-//White space
-####**Picture Key**  //Explanation of GUI/Interaction image (If it exists)
-![]()  // Image of GUI/Interaction (If it exists)
-//Whitespace
-//Next item if multiple are on one page. Condense anything that has multiple but similar functions into one page
+**THIS PAGE IS ONLY USEFUL IN EDIT MODE!**
 
-//Copy paste template below (Paste per number of items on page.)
+# ** **  // Name of the contents. Should match page name.  
+![]()  // Image of block/Item  
+//White space  
+**Vanilla EMC = **  // Default EMC of said item.  
+//White space  
+### Crafting Recipe  // Crafting recipe header  
+![]()  // Image of crafting recipe  
+//White space  
+### What it does  //Simple explanation of what it will do One per line  
+//White space  
+####**Picture Key**  //Explanation of GUI/Interaction image (If it exists)  
+![]()  // Image of GUI/Interaction (If it exists)  
+//Whitespace  
+//Next item if multiple are on one page. Condense anything that has multiple but similar functions into one page  
+
+//Copy paste template below (Paste per number of items on page.)  
 
 # ** **  
 ![]()  
