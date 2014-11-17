@@ -5,8 +5,8 @@ All Blocks/Items as of 0.2D-DEV10
 **Blocks**
  + ![](http://i.imgur.com/nOgiv5X.png) [Alchemical Chest](https://github.com/MozeIntel/ProjectE/wiki/Alchemical-Chest) 
  + ![](http://i.imgur.com/75sfQB2.png) [Interdiction Torch](https://github.com/MozeIntel/ProjectE/wiki/Interdiction-Torch)
- + ![](http://i.imgur.com/RvDTXoj.png) Transmutation Table
- + ![](http://i.imgur.com/vkmVMXx.png) Energy Condenser
+ + ![](http://i.imgur.com/RvDTXoj.png) [Transmutation Table](https://github.com/MozeIntel/ProjectE/wiki/Transmutation-Table)
+ + ![](http://i.imgur.com/vkmVMXx.png) [Energy Condenser](https://github.com/MozeIntel/ProjectE/wiki/Energy-Condenser)
  + ![](http://i.imgur.com/0JxAflX.png) Red Matter Furnace
  + ![](http://i.imgur.com/COdIoVz.png) Dark Matter Furnace
  + ![](http://i.imgur.com/cAfJ2z4.png) Red Matter Block
