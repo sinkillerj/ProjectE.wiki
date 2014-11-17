@@ -11,7 +11,7 @@
 ### What it does  //Simple explanation of what it will do One per line  
 //White space  
 ####**Picture Key**  //Header for explanation of GUI/Interaction image (If it exists)  
-** - **   //Identifier - Explanation in bold
+** ** -   //Identifier - Explanation in bold
 ![]()  // Image of GUI/Interaction (If it exists)  
 //Whitespace  
 //Next item if multiple are on one page. Condense anything that has multiple but similar functions into one page  
@@ -29,5 +29,5 @@
 ### What it does  
 
 ####**Picture Key**  
-** **  
+** ** -  
 ![]()  
