@@ -9,7 +9,7 @@
 ### What it does
 The Interdiction Torch will repel mobs away from wherever the torch is placed.  
 It will push the mob out to the 8th block in all directions.  
-NOTE: The torch only lights up 5 blocks from the torch.  
+The torch only lights up 5 blocks out from the torch.  
 
 **Picture Key**  
 Red Wool - Edge of the torches effect  
