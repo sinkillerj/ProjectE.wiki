@@ -19,7 +19,7 @@ All Blocks/Items as of 0.2D-DEV10
 ![](http://i.imgur.com/COdIoVz.png)![](http://i.imgur.com/0JxAflX.png) **Whats cookin?** 
  
 ##[Matter Blocks](https://github.com/MozeIntel/ProjectE/wiki/Matter-Blocks)
-![](http://i.imgur.com/NH4wcM7.png)![](http://i.imgur.com/335naFV.png) **It Matters!**  
+![](http://i.imgur.com/NH4wcM7.png)![](http://i.imgur.com/335naFV.png) **Solid Matter!**  
 
 ##[Energy Collectors](https://github.com/MozeIntel/ProjectE/wiki/Energy-Collectors)
 ![](http://i.imgur.com/RKjuyw8.png)![](http://i.imgur.com/1T5wKZW.png)![](http://i.imgur.com/Dm2k9lS.png) **EMC from light!**  
