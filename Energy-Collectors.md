@@ -15,13 +15,15 @@ Has an internal buffer of 10,000 EMC.
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
-**Right Bottom Slot** - Current fuel to upgrade.  
+**Right Bottom Slot** - Current fuel to upgrade or charging Klein Star.  
 **Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
 **Right Top Slot** - Fuel output.  
 **Sun Icon** - Current light level.  
 **Arrow Up** - Current progress to next fuel.  
 **Top Blue Bar** - How full the internal buffer is.  
-**Number** - Currently held EMC.  
+**Bottom Blue Bar** - How full the Klein Star is.  
+**Top Number** - Currently held EMC.  
+**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)  
 ![](http://i.imgur.com/Ka9NhN2.png)  
 
 # **Energy Collector MK2**  
@@ -47,7 +49,9 @@ Has an internal buffer of 30,000 EMC.
 **Sun Icon** - Current light level.  
 **Arrow Up** - Current progress to next fuel.  
 **Top Blue Bar** - How full the internal buffer is.  
-**Number** - Currently held EMC.  
+**Bottom Blue Bar** - How full the Klein Star is.  
+**Top Number** - Currently held EMC.  
+**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)   
 ![](http://i.imgur.com/PjvePrM.png)  
 
 # **Energy Collector MK3**  
@@ -73,5 +77,7 @@ Has an internal buffer of 60,000 EMC.
 **Sun Icon** - Current light level.  
 **Arrow Up** - Current progress to next fuel.  
 **Top Blue Bar** - How full the internal buffer is.  
-**Number** - Currently held EMC.   
+**Bottom Blue Bar** - How full the Klein Star is.  
+**Top Number** - Currently held EMC.  
+**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)     
 ![](http://i.imgur.com/E2jhCLm.png)  
