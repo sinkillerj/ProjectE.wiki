@@ -12,6 +12,7 @@ EMC generation equation: (Light level + 1) * 4 / 16
 Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
 Passes EMC to blocks that can accept it.  
 Has an internal buffer of 10,000 EMC.  
+Does not need extra light in nether.  
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
@@ -40,6 +41,7 @@ EMC generation equation: (Light level + 1) * 12 / 16
 Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
 Passes EMC to blocks that can accept it.  
 Has an internal buffer of 30,000 EMC.  
+Does not need extra light in nether.  
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
@@ -68,6 +70,7 @@ EMC generation equation: (Light level + 1) * 40 / 16
 Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
 Passes EMC to blocks that can accept it.  
 Has an internal buffer of 60,000 EMC.  
+Does not need extra light in nether.  
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
