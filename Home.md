@@ -2,7 +2,7 @@ Welcome to the ProjectE wiki!
 
 All Blocks/Items as of 0.2D-DEV10
 
-**Blocks**  
+#**Blocks**  
 ##[Alchemical Chest](https://github.com/MozeIntel/ProjectE/wiki/Alchemical-Chest) 
 ![](http://i.imgur.com/nOgiv5X.png) **104 Slots of storage!**  
 
@@ -30,20 +30,29 @@ All Blocks/Items as of 0.2D-DEV10
 ##[Fuel Blocks](https://github.com/MozeIntel/ProjectE/wiki/Fuel-Blocks)
 ![](http://i.imgur.com/xy74j72.png)![](http://i.imgur.com/6GeW5CU.png)![](http://i.imgur.com/VOOTshI.png) **We didn't start the fire!**
 
- + Nova Catalyst
- + Nova Cataclysm
+##[Explosives]
+![](http://i.imgur.com/uafzFBI.png)![](http://i.imgur.com/U4nFFc8.png)
 
-**Items**
- + Philosopher's Stone
- + Alchemical Bag
- + Repair Talisman
- + Klein Star
- + Alchemical Coal
- + Mobius Fuel
- + Aeternalis Fuel
- + Covalence Dust
- + Dark Matter
- + Red Matter
+#**Items**
+##Philosopher's Stone
+![](http://i.imgur.com/Zk8ZBrl.png)  
+
+##Alchemical Bag
+![](http://i.imgur.com/uGQWa5T.png)![](http://i.imgur.com/vLU4qII.png)![](http://i.imgur.com/IrFsEbf.png)![](http://i.imgur.com/vDdxyvY.png)![](http://i.imgur.com/jOvvbDY.png)![](http://i.imgur.com/hbZ6d9k.png)![](http://i.imgur.com/jcFaJX2.png)![](http://i.imgur.com/d9k8fys.png)![](http://i.imgur.com/e3cTUJC.png)![](http://i.imgur.com/WuQKMv9.png)![](http://i.imgur.com/03uALUm.png)![](http://i.imgur.com/LFDDUff.png)![](http://i.imgur.com/RroC4HS.png)![](http://i.imgur.com/oJQe2cD.png)![](http://i.imgur.com/RmMUocb.png)![](http://i.imgur.com/IDxjXOz.png)
+
+##Repair Talisman
+![](http://i.imgur.com/bXknaFv.png)  
+
+##Klein Star
+![](http://i.imgur.com/Ov4jBNR.png)![](http://i.imgur.com/W9RWg8K.png)![](http://i.imgur.com/1CF2uHe.png)![](http://i.imgur.com/5PHrxuW.png)![](http://i.imgur.com/Obj0Vjx.png)![](http://i.imgur.com/1UnhCJD.png)
+
+##Fuel
+![](http://i.imgur.com/dq1Hocw.png)![](http://i.imgur.com/g6yzZSH.png)![](http://i.imgur.com/I4dwN3K.png)
+
+##Covalence Dust
+![](http://i.imgur.com/fG98NaE.png)![](http://i.imgur.com/djQzXPg.png)![](http://i.imgur.com/YboPcZM.png)
+
+##Matter
  + Dark/Red Matter Pickaxe
  + Dark/Red Matter Axe
  + Dark/Red Matter Shovel
