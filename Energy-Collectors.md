@@ -7,12 +7,27 @@
 ![](http://i.imgur.com/ZigBZ3w.png)
 
 ### What it does  
-Turns light into EMC at 4 EMC per second at max light.  
-EMC generation equation: (Light level + 1) * 4 / 16  
-Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
-Passes EMC to blocks that can accept it.  
-Has an internal buffer of 10,000 EMC.  
-Does not need extra light in nether.  
+You wonder if there is a way to harness the most prevalent and constant energy in this world - light.
+After several weeks of tinkering and lots of trips into that dreaded underworld for the glowing dust, you manage to throw a contraption together. It seems to **generate about 4 EMC per second when given strong light, and about 0.25 EMC less per second** as the light deteriorates. Since you have worked a furnace into the devices, you find that the EMC is infused into specific items placed in the input slots, transmuting them into higher-powered materials by collecting the EMC value difference through light energy. It **holds about 10000 EMC**.
+
+The sheer heat of the nether world seems to negate the need for light energy, as the Collector operates at full speed there, not that any Alchemist in their right mind would stay in the underworld long...
+
+Transmutation Order Findings:
+* Charcoal
+* Redstone
+* Coal
+* Gunpowder
+* Glowstone
+* Alchemical Coal
+* Block of Redstone
+* Blaze Powder
+* Coal Block
+* Glowstone Block
+* Mobius Fuel
+* Alchemical Coal Block
+* Aeternalis Fuel
+* Mobius Fuel Block
+* Aeternalis Fuel Block
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
@@ -36,12 +51,7 @@ Does not need extra light in nether.
 ![](http://i.imgur.com/pWZvQyv.png)
 
 ### What it does  
-Turns light into EMC at 12 EMC per second at max light.  
-EMC generation equation: (Light level + 1) * 12 / 16  
-Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
-Passes EMC to blocks that can accept it.  
-Has an internal buffer of 30,000 EMC.  
-Does not need extra light in nether.  
+Working a piece of dark matter into the reception plane and adding more hellish glowstone dust seem to improve the efficiency of the machine. It now **generates at 12 EMC per second at maximum speed, deteriorating at 0.75 EMC per light level lost. It holds 30,000 EMC.**
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
@@ -65,12 +75,7 @@ Does not need extra light in nether.
 ![](http://i.imgur.com/kqT4bVY.png)
 
 ### What it does  
-Turns light into EMC at 40 EMC per second at max light.  
-EMC generation equation: (Light level + 1) * 40 / 16  
-Turns EMC fuels into the next tier up for the EMC difference. (Redstone(64EMC) -> Coal(128EMC) costs 64 EMC)  
-Passes EMC to blocks that can accept it.  
-Has an internal buffer of 60,000 EMC.  
-Does not need extra light in nether.  
+Working a piece of fiery red matter into the reception plane and adding even more hellish glowstone dust seem to further improve the efficiency of the machine. It now **generates at 40 EMC per second at maximum speed, deteriorating at 2.5 EMC per light level lost. It holds 60,000 EMC.** 
 
 ####**Picture Key**  
 **Left Slots** - EMC fuel storage.  
