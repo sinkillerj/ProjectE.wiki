@@ -1,0 +1,2 @@
+# **Void Ring**  
+There are rumors of a ring that combines the powers of the Gem of Eternal Density and the Black Hole Band. Unfortunately, these rumors appear to be as such. Perhaps, in the distant past, this item existed, but now there seems to be no way of recreating it, no matter how hard you try to slam your Gem onto the Band.
