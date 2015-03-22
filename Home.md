@@ -1,7 +1,8 @@
 Welcome to the ProjectE wiki!
 
 Still under construction, mind the dust!
-Contributors welcome!
+
+Contributors welcome (PLEASE READ the [Contributor Guidelines](https://github.com/sinkillerj/ProjectE/wiki/Contributor-Guidelines)!)
 
 All Blocks/Items as of 0.2D-DEV10
 
