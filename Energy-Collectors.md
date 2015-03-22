@@ -1,10 +1,10 @@
 # **Energy Collector MK1**  
-![](http://i.imgur.com/RKjuyw8.png)  
+<need new pic>
 
 **Vanilla EMC = 82,953**  
 
 ### Crafting Recipe  
-![](http://i.imgur.com/ZigBZ3w.png)
+<need new recipe pic>
 
 ### What it does  
 You wonder if there is a way to harness the most prevalent and constant energy in this world - light.
@@ -44,50 +44,26 @@ Transmutation Order Findings:
 **Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)  
 ![](http://i.imgur.com/Ka9NhN2.png)  
 
+
 # **Energy Collector MK2**  
-![](http://i.imgur.com/1T5wKZW.png)  
+<need new pic>
 
 **Vanilla EMC = 232,969**  
 
 ### Crafting Recipe  
-![](http://i.imgur.com/pWZvQyv.png)
+<need recipe shot>
 
 ### What it does  
 Working a piece of dark matter into the reception plane and adding more hellish glowstone dust seem to improve the efficiency of the machine. It now **generates at 12 EMC per second at maximum speed, deteriorating at 0.75 EMC per light level lost. It holds 30,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
 
-####**Picture Key**  
-**Left Slots** - EMC fuel storage.  
-**Right Bottom Slot** - Current fuel to upgrade.  
-**Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
-**Right Top Slot** - Fuel output.  
-**Sun Icon** - Current light level.  
-**Arrow Up** - Current progress to next fuel.  
-**Top Blue Bar** - How full the internal buffer is.  
-**Bottom Blue Bar** - How full the Klein Star is.  
-**Top Number** - Currently held EMC.  
-**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)   
-![](http://i.imgur.com/PjvePrM.png)  
 
 # **Energy Collector MK3**  
-![](http://i.imgur.com/Dm2k9lS.png)  
+<Need new pic>
 
 **Vanilla EMC = 710,665**  
 
 ### Crafting Recipe  
-![](http://i.imgur.com/kqT4bVY.png)
+<Need new recipe shot>
 
 ### What it does  
 Working a piece of fiery red matter into the reception plane and adding even more hellish glowstone dust seem to further improve the efficiency of the machine. It now **generates at 40 EMC per second at maximum speed, deteriorating at 2.5 EMC per light level lost. It holds 60,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
-
-####**Picture Key**  
-**Left Slots** - EMC fuel storage.  
-**Right Bottom Slot** - Current fuel to upgrade.  
-**Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
-**Right Top Slot** - Fuel output.  
-**Sun Icon** - Current light level.  
-**Arrow Up** - Current progress to next fuel.  
-**Top Blue Bar** - How full the internal buffer is.  
-**Bottom Blue Bar** - How full the Klein Star is.  
-**Top Number** - Currently held EMC.  
-**Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)     
-![](http://i.imgur.com/E2jhCLm.png)  
