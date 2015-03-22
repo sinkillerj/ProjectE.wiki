@@ -1,17 +1,15 @@
 # **Interdiction Torch**
-![](http://i.imgur.com/75sfQB2.png)
+need new
 
 **Vanilla EMC = 12,932**
 
 ### Crafting Recipe  
-![](http://i.imgur.com/F3bBAGW.png)
+need new
 
 ### What it does
-The Interdiction Torch will repel mobs away from wherever the torch is placed.  
-It will push the mob out to the 8th block in all directions.  
-The torch only lights up 5 blocks out from itself.  
+You investigate the seemingly magical properties of Redstone and its torch form. By sprinkling glow dust and transmuting some diamonds, you end up with a green torch glowing with power. It seems to repel mobs away from itself and emits light. It also seems to cast some sort of protective bubble - projectiles are repulsed when they near the torch.
 
 ####**Picture Key**  
 **Red Wool** - Edge of the torches effect  
 **Yellow X** - Area mobs can spawn (Low light level)  
-![](http://i.imgur.com/0jzQ7CF.png)
+need new
