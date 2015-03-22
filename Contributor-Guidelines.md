@@ -1,5 +1,6 @@
 # **Contributor Guidelines**  
 ### Things that need to be done
+* Create pages for all the DM/RM tools and armors
 * Finish writing all pages with the [WIP] tag in title
 * Go through and recreate all images and screenshots
 
