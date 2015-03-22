@@ -1,24 +1,21 @@
 # **Energy Condenser (MK1)**
-![](http://i.imgur.com/vkmVMXx.png) 
+need new
 
 **Vanilla EMC = 42,011**  
 
 ### Crafting Recipe 
-![](http://i.imgur.com/ckYif2z.png)  
+need new pic
 
 ### What it does  
-Consumes items one at a time to create the target item.  
-Items without an EMC can not be placed into it.  
-Any EMC that is stored will stay even if no target item is there.
-If the output is full the Energy Condenser will store the EMC and show a full progress bar until the EMC is less than the target items.  
-Energy Condensers can be placed next to Energy Collectors and Anti-Matter Relays.
+By coating an [Alchemical Chest](https://github.com/sinkillerj/ProjectE/wiki/Alchemical-Chest) with jewels and obsidian and applying some magical power, you have managed to produce a device that will automatically replicate items given other items, via EMC. 
+This first build converts items into EMC one at a time. When enough EMC amasses, the target item is created and placed in the chest. It seems to hungrily pull EMC from [Collectors](https://github.com/sinkillerj/ProjectE/wiki/Energy-Collectors) and [Relays](https://github.com/sinkillerj/ProjectE/wiki/Anti-Matter-Relays) around itself to use in the creation of items.
 
 ####**Picture Key** 
 **Top Left Slot** - Item for the Energy Condenser to target.  
 **Blue Bar** - Progress of the chest to the target item.  
 **Number** - Current amount of EMC stored for the target item.  
 **Inventory** - Place items with an EMC to be consumed and target items are placed here after being created.  
-![](http://i.imgur.com/l2gNfYE.png)
+need new pic
 
 # **Energy Condenser (MK2)**
 
@@ -28,7 +25,7 @@ Energy Condensers can be placed next to Energy Collectors and Anti-Matter Relays
 ![](http://i.imgur.com/aq5ZyVC.png)
 
 ### What it does 
-Works the same as an MK1 but instead of consuming one item at a time it consumes stacks and has a split input/output.
+By working in large quantities of the powerful red and dark matters, you manage to dramatically speed up the construct. It now pulls items apart into EMC 64 at a time. It also now has a separate chamber to place transmuted items.
 
 ####**Picture Key**  
 **Top Left Slot** - Item for the Energy Condenser to target.  
@@ -36,4 +33,4 @@ Works the same as an MK1 but instead of consuming one item at a time it consumes
 **Number** - Current amount of EMC stored for the target item.  
 **Right Inventory** - Input to be consumed.   
 **Left Inventory** - Target output. Nothing will be consumed from this side.  
-![](http://i.imgur.com/Q2ILiqv.png)
+need new pic
