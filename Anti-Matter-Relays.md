@@ -7,11 +7,9 @@
 ![](http://i.imgur.com/e5Az8gY.png)
 
 ### What it does  
-Burns items for EMC to store or relay.
-Pulls EMC from blocks that produce EMC and stores it or relays it.  
-Has an internal buffer of 100,000 EMC.  
-Can transport 64 EMC per second.
-Adds 1 EMC per second when transporting.
+Having mastered the conversion of items into other items via transmutation, you seek a more persistent method of EMC creation and storage. After tinkering with the crystals of the rare material diamond, you figure out a way to focus light beams on certain items, melting them down into pure EMC. This block, which you've dubbed the Anti-Matter Relay, can convert items into EMC form. The highly reactive block also strangely pulls and pushes EMC from and to various blocks. Notably, it pulls from [Energy Collectors](https://github.com/sinkillerj/ProjectE/wiki/Energy-Collectors) and can push to [Energy Condensers](https://github.com/sinkillerj/ProjectE/wiki/Energy-Condenser). You've heard rumors of fabled constructs called "Power Flowers" from other alchemists, perhaps this is somehow relevant?
+ 
+You find that this first prototype you've made can **store about 100,000 EMC and transfer it at about 64 EMC per second**. The vibrations from the Energy seem to give a **1 EMC per second bonus whenever EMC flows**.
 
 ####**Picture Key**  
 **Left Slots** - Items to burn into EMC.  
@@ -31,11 +29,7 @@ Adds 1 EMC per second when transporting.
 ![](http://i.imgur.com/Hteegfd.png)
 
 ### What it does  
-Burns items for EMC to store or relay.  
-Pulls EMC from blocks that produce EMC and stores it or relays it.  
-Has an internal buffer of 1,000,000 EMC.   
-Can transport 129 EMC per second.  
-Adds 3 EMC per second when transporting.  
+You've improved your design by adding a piece of dark matter and another layer of insulation. The device can now **store 1,000,000 EMC and transfer 129 EMC per second**. It also seems to give a **bonus of 3 EMC per second when transferring EMC.**
 
 ####**Picture Key**  
 **Left Slots** - Items to burn into EMC.  
@@ -55,11 +49,7 @@ Adds 3 EMC per second when transporting.
 ![](http://i.imgur.com/qbk1aQt.png)
 
 ### What it does  
-Burns items for EMC to store or relay.  
-Pulls EMC from blocks that produce EMC and stores it or relays it.  
-Has an internal buffer of 10,000,000 EMC.   
-Can transport 640 EMC per second.  
-Adds 10 EMC per second when transporting.  
+Infusing a fiery piece of red matter and adding even more insulation prove valuable as the **EMC storage capacity has increased tenfold to 10,000,000 EMC and transport throughput is now 640 EMC per second**. The **bonus EMC also seems to have risen to 10 EMC per second.**
 
 ####**Picture Key**  
 **Left Slots** - Items to burn into EMC.  
