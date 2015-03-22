@@ -12,6 +12,8 @@ After several weeks of tinkering and lots of trips into that dreaded underworld 
 
 The sheer heat of the nether world seems to negate the need for light energy, as the Collector operates at full speed there, not that any Alchemist in their right mind would stay in the underworld long...
 
+The device also seems capable of focusing EMC into the powerful Klein Stars, when they are placed in the machine.
+
 Transmutation Order Findings:
 * Charcoal
 * Redstone
