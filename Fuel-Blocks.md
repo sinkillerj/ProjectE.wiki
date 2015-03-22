@@ -1,3 +1,5 @@
+Like mundane coal found in the world, the Alchemical Fuels can also be crafted together for convenience and decoration.
+
 # **Alchemical Coal Block**  
 ![](http://i.imgur.com/EeqHjHV.png)  
 
