@@ -11,10 +11,12 @@
 Intra-link pages: When everything is done, if a page refers to another item in MC or ProjectE, add a link to it.
 
 Create pages:
-* RM/DM Tools
-* RM/DM Armor
+* RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
+* RM/DM Armor (one page per set)
 
 Write pages:
+* RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
+* RM/DM Armor (one page per set)
 * Black Hole Band
 * Body Stone
 * Catalytic Lens
@@ -41,6 +43,8 @@ Write pages:
 * Zero Ring
 
 Add images to pages:
+* RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
+* RM/DM Armor (one page per set)
 * Alchemical Tome
 * Antimatter Relay
 * Black Hole Band
