@@ -10,7 +10,7 @@ Congratulations on embarking on your new journey, Minecrafter! Perhaps you are w
 
 The art of alchemy has been known [since ancient times](http://minecraft.gamepedia.com/Beta_1.7.3#1.7.3). It was discovered by a man by the name of [x3n0ph0b3](https://twitter.com/x3n0ph0b3x), and refined through [multiple](https://www.youtube.com/watch?v=3S9Pi67Fi7I) [iterations](https://www.youtube.com/watch?v=a411c9wWDLs). After x3n0ph0b3's retirement, a new apprentice, [Pahimar](https://twitter.com/pahimar), took up the development of the art. 
 
-Our story grows more complex after this. The people of the country began speaking out, shaming alchemists for their work, calling them "lazy cheaters", uttering strange words to the kin of "EE2 OP!!!!!!". The art of alchemy itself was deemed too powerful ("OP") by the people. In response to this, Pahimar abandoned his developments and began research anew, preferring investigation of [other means of alchemy](http://www.pahimar.com/mods/equivalent-exchange-3/), while other alchemists were driven into hiding or gave up on alchemy altogether.
+Our story grows more complex after this. The people of the country began speaking out, shaming alchemists for their work, calling them "lazy cheaters", uttering strange words to the kin of "EE2 OP!!!!!!". The art of alchemy itself was deemed too powerful ("OP") by the people. In response to this, Pahimar abandoned his developments and began research anew, preferring investigation of [other means of alchemy](https://github.com/pahimar/Equivalent-Exchange-3), while other alchemists were driven into hiding or gave up on alchemy altogether.
 
 ...
 
