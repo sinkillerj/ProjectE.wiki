@@ -14,7 +14,7 @@ Our story grows more complex after this. The people of the country began speakin
 
 ...
 
-Though many in the world above believe that the true art of alchemy, the knowledge of x3n0ph0b3 himself, has been lost, we gladly beg to differ. A wanderer, [MozeIntel](https://twitter.com/Moze_Intel), happened upon a piece of lore from the distant past and attempted to reproduce it in its entirety. Following clues and joined by [SinkillerJ](https://twitter.com/sinkillerj), they eventually happened upon the abode of old x3n0ph0b3! With his blessing, they set to work rewriting, setting into new stone, the knowledge of ages past.
+Though many in the world above believe that the true art of alchemy, the knowledge of x3n0ph0b3 himself, has been lost, we gladly beg to differ. A wanderer, [MozeIntel](https://twitter.com/Moze_Intel), happened upon a piece of lore from the distant past and attempted to reproduce it in its entirety. Eventually, for reasons unknown (reasons he strangely described as "IRL"), Moze had to retire. Another apprentice, [SinkillerJ](https://twitter.com/sinkillerj), eager to lead the investigation, stepped up and forged onward. Following clues, he eventually happened upon the abode of old x3n0ph0b3! With his blessing, he set to work rewriting, setting into new stone, the knowledge of ages past.
 
 Now we step into the light. The eyes of the world are upon us once more. How will the alchemists be accepted this time?...
 
