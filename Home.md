@@ -17,12 +17,16 @@ Our story grows more complex after this. The people of the country began speakin
 Though many in the world above believe that the true art of alchemy, the knowledge of x3n0ph0b3 himself, has been lost, we gladly beg to differ. A wanderer, [MozeIntel](https://twitter.com/Moze_Intel), happened upon a piece of lore from the distant past and attempted to reproduce it in its entirety. Following clues and joined by [SinkillerJ](https://twitter.com/sinkillerj), they eventually happened upon the abode of old x3n0ph0b3! With his blessing, they set to work rewriting, setting into new stone, the knowledge of ages past.
 
 Now we step into the light. The eyes of the world are upon us once more. How will the alchemists be accepted this time?...
+
 With our hardest work, our team:
 * SinkillerJ
 * Blubberblub
 * Kolatra
 * Williewillus
 * Moze_Intel
+
 do impart upon you, fellow crafter, our most extensive knowledge of the alchemical arts and the magical powers associated with their use. 
 
-We present....[](https://raw.githubusercontent.com/sinkillerj/ProjectE/master/src/main/resources/assets/projecte/logo.png)
+We present....
+
+![](https://raw.githubusercontent.com/sinkillerj/ProjectE/master/src/main/resources/assets/projecte/logo.png)
