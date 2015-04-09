@@ -1,7 +1,7 @@
 # **Covalence Dust**  
 ![]()  
 
-**Vanilla EMC = **  
+**Vanilla EMC = Low: 1, High: 40 **  
 
 ### Crafting Recipe  
 ![](http://i.imgur.com/tKPdmOj.png?1)
