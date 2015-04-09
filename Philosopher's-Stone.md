@@ -4,7 +4,7 @@
 **Vanilla EMC = **  
 
 ### Crafting
-![Philosopher's Stone Recipe](http://imgur.com/tKPdmOj&x8sMUPE&RhehBvq&WcCSPPx#3)
+![](http://i.imgur.com/WcCSPPx.png?1)
 
 ### What it does  
 
