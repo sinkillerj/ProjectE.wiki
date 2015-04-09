@@ -21,7 +21,6 @@ Write pages:
 * Body Stone
 * Catalytic Lens
 * Dark Matter
-* Covalence Dust - only the high covalence dust is missing
 * Destruction Catalyst
 * Evertide
 * Gem Armor
