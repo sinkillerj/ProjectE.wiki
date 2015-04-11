@@ -16,9 +16,6 @@
 ### Things that need to be done
 Intra-link pages: When everything is done, if a page refers to another item in MC or ProjectE, add a link to it.
 
-Create pages:
-* RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
-
 Write pages:
 * RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
 * RM/DM Armor (one page per set)
