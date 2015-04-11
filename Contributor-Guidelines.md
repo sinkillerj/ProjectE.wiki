@@ -1,4 +1,10 @@
 # **Contributor Guidelines**  
+### Wiki Contributors
+* williewillus - Head of Lore
+* sinkillerj - Mod team lead
+* Schner1 - Contributor
+* Claycorp - Old wiki
+
 ### Writing Guidelines
 * Be accurate
 * Use the [New Page Template](https://github.com/sinkillerj/ProjectE/wiki/New-Page-Template) for new pages
@@ -12,7 +18,6 @@ Intra-link pages: When everything is done, if a page refers to another item in M
 
 Create pages:
 * RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
-* RM/DM Armor (one page per set)
 
 Write pages:
 * RM/DM Tools (one page for all DM tools, one page for all RM tools, one page each for morningstar and katar)
