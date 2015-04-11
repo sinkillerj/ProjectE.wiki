@@ -24,7 +24,6 @@ With our hardest work, our team:
 * Kolatra
 * Williewillus
 * Moze_Intel
-* Schner1
 
 do impart upon you, fellow crafter, our most extensive knowledge of the alchemical arts and the magical powers associated with their use. 
 
