@@ -1,6 +1,6 @@
 **CONTRIBUTORS: Go to edit mode and copy the source of this page, then paste it into your new page.**
 
-//Copy paste template below (Paste per number of items on page.)  
+Copy-paste template below from edit mode.
 
 # ** **  
 ![]()  
