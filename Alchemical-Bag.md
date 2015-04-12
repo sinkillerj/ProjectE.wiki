@@ -5,7 +5,8 @@
 
 ### Crafting Recipe  
 ![](http://i.gyazo.com/5d4cf08c524e8b6ab660f11cd59db9a0.png)
-Note: Any other wool color can be used. Note that all 5 wool must be the same color.
+
+Note: Any other wool color can be used, but all 5 wool must be the same color.
 
 ### What it does  
 A practicing alchemist like yourself has no time to constantly pick up and place down alchemical chests for storage. By sprinkling high power covalence dust on an alchemical chest and wrapping it in cloth, you've managed to shrink the chest down to the size of a pouch. The bag has all the capacity of the chest. Curiously, the bags seem to be bound to some metaphysical network, as all bags of the same color seem to contain the same items, regardless of if the bag was yours or your neighbor's.
