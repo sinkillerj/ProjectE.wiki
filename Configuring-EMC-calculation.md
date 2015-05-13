@@ -36,10 +36,11 @@ The `pregenerate`-config option allows you to disable the EMC calculation.
 When you enable this option the next EMC calculation will generate a `pregenerated_emc.json` file that contains all the EMC values.   
 As long as this option is set to `true` and the file exist the EMC calculation will not be executed. Instead the file will be loaded.
 
-**Warning:** Any other changes to the `mapping.cfg` or the `custom_emc.cfg` will **NOT** take effect until you delete/rename the `pregenerated_emc.json` file. This also includes the `setEMC`, `removeEMC` commands. These will change the `custom_emc.cfg` file but you will not see the changes until you remove/rename the file. 
+**Warning:** Any other changes to the `mapping.cfg` or the `custom_emc.cfg` will **NOT** take effect until you delete/rename the `pregenerated_emc.json` file. This also includes the `setEMC` and `removeEMC` commands. These will change the `custom_emc.cfg` file but you will not see the changes until you remove/rename the file. 
 Accordingly the `reloadEMC` command will only reload the file, but not do a new EMC calculation!
 
 The EMC calculation will not happen again, until that file is removed or the config option is set back to `false`!
+If you set the option back to false the file will not be loaded, even if it exists!
 
 ##### Usages of pregenerated EMC values
 ###### Speed
