@@ -18,7 +18,6 @@ You find that this first prototype you've made can **store about 100,000 EMC and
 **Right Slot** - Klein Star charging.  
 **Right Blue Bar** - Klein Star charge progress.  
 **Top Blue Bar** - Relays internal buffer.  
-![](http://i.imgur.com/v7AP63n.png)  
 
 # **Anti-Matter Relay MK2**  
 ![MK2](http://i.imgur.com/gGPbhEE.png)
@@ -38,7 +37,6 @@ You've improved your design by adding a piece of dark matter and another layer o
 **Right Slot** - Klein Star charging.  
 **Right Blue Bar** - Klein Star charge progress.  
 **Top Blue Bar** - Relays internal buffer.  
-![](http://i.imgur.com/1tY5zl0.png)  
 
 # **Anti-Matter Relay MK3**  
 ![MK3](http://i.imgur.com/AZ3mtzC.png)  
@@ -58,4 +56,3 @@ Infusing a fiery piece of red matter and adding even more insulation prove valua
 **Right Slot** - Klein Star charging.  
 **Right Blue Bar** - Klein Star charge progress.  
 **Top Blue Bar** - Relays internal buffer.  
-![](http://i.imgur.com/XtLpFxy.png)  
