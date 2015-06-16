@@ -1,11 +1,12 @@
 # **Transmutation Table**
 
-need new
+![Transmutation Table](http://i.imgur.com/BH5iXN6.png)
 
 **Vanilla EMC = 260**
 
 ### Crafting Recipe 
-need new
+
+![Crafting Recipe for the Transmutation Table](http://i.imgur.com/q2kTLOh.png)
 
 ### What it does  
 By using your philosopher's stone on stone and obsidian, you manage to create a worktable from which you can perform all your transmutations. By placing items into the fire slot on the table, they are burned into EMC, which can then be used to create items from the output slots. However, the table must gain knowledge on how to create these items. The table gains knowledge whenever an item enters any of its slots.
@@ -20,5 +21,4 @@ There are rumors of a hidden Alchemical Tome that will give complete knowledge o
 **Right Outer Ring** - Shows the items with the most amount of EMC from what is currently stored in the table.    
 **Right Inner Ring** - Shows the highest fuel for the EMC currently in the table.  
 **Right Center Slot** - Locks the highest EMC to whatever item is placed in the slot.  
-**Fire Slot** - Consumes the item put here. It also teaches the table the item if it has not been learned yet. You can use Shift+Click to put items in here faster.  
-need new
+**Fire Slot** - Consumes the item put here. It also teaches the table the item if it has not been learned yet. You can use Shift+Click to put items in here faster.
