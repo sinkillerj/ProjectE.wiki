@@ -44,6 +44,15 @@
 <tr><td>Ring of Arcana</td></tr>
 <tr><td>Mind Stone</td></tr>
 <tr><td>Divining Rod</td></tr>
-  <tr><td>Philosophers Stone</td></tr>
-
+<tr><td>Philosophers Stone</td></tr>
+<tr><td>Mercurial Eye</td></tr>
+<tr><td>Dark/Red Matter Pickaxe</td></tr>
+<tr><td>Dark/Red Matter Axe</td></tr>
+<tr><td>Dark/Red Matter Shovel</td></tr>
+<tr><td>Dark/Red Matter Sword</td></tr>
+<tr><td>Dark/Red Matter Hoe</td></tr>
+<tr><td>Dark/Red Matter Shears</td></tr>
+<tr><td>Dark/Red Matter Hammer</td></tr>
+<tr><td>Red Katar</td></tr>
+<tr><td>Red Morningstar</td></tr>
 </table>
