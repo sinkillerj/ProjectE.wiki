@@ -31,7 +31,7 @@
   <tr><td>Ignition Ring</td>
     <td>Ignites Fires(16x10x16) when activated, extinguishes fires(3x3x3) when deactivated. FireImmunity</td>
     <td>Yes</td><td> </td><td> </td><td> </td><td>Simulates Hotbar</td><td>Ignite nearby Entitys</td>
-    <td colspan=2>Ignite TNT</td><td>Activate the Band</td><td> </td><td> </td><td>Should fire a projectile - does not</td><td>Consumes EMC when activated</tr>
+    <td colspan=2>Ignite TNT</td><td>Activate the Band</td><td> </td><td> </td><td>Fires a Projectile that creates a 3x3 fire</td><td>Consumes EMC when activated</tr>
   <tr><td>Zero Ring</td></tr>
   <tr><td>Void Ring</td></tr>
   <tr><td>Ring of Arcana</td></tr>
