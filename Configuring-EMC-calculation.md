@@ -50,7 +50,7 @@ It might also be useful if you are setting a lot of EMC values manually. You don
 ###### Versioning
 Are you afraid your perfectly crafted EMC values might be changing in the future in case of an update or something else? Just pregenerate the EMC values and these will never change again until you want them to.
 
-Because the `pregenerated_emc.json` file is readable and [JSON](http://www.json.org/) you can use [this JSON Diff tool](http://tlrobinson.net/projects/javascript-fun/jsondiff/) to find out what has changed in your EMC values. Just copy & paste two versions of the file into the textboxes and see the differences.
+Because the `pregenerated_emc.json` file is readable and [JSON](http://www.json.org/) you can use [this JSON Diff tool](http://benjamine.github.io/jsondiffpatch/demo/index.html) to find out what has changed in your EMC values. Just copy & paste two versions of the file into the textboxes and see the differences.
 
 ### Category: `mapperConfigurations`
 This category contains configurations for enabled mappers. Always check this category after you enabled a mapper to see if it has additional configuration options.
