@@ -1,7 +1,7 @@
 # **Philosopher's Stone**  
 ![]()  
 
-**Vanilla EMC = **  
+**Vanilla EMC = 9,984**  
 
 ### Crafting
 ![](http://i.imgur.com/WcCSPPx.png?1)
