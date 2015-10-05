@@ -38,6 +38,7 @@
 * [[Evertide Amulet]]
 * [[Gem of Eternal Density]]
 * [[Harvest Goddess Band]]
+* [[Hyperkinetic Lens]]
 * [[Interdiction Torch]]
 * [[Life Stone]]
 * [[Mercurial Eye]]
@@ -55,6 +56,5 @@
 ####Ingredients
 * [[Dark Matter]] ([[Block|Matter Blocks]])
 * [[Red Matter]] ([[Block|Matter Blocks]])
-* [[Hyperkinetic Lens]]
 * [[Iron Band]]
 * [[Klein Star]]
