@@ -13,7 +13,7 @@ Swiftwolf's Rending Gale or SWRG for short is a ring that harnesses the powers o
 
 ### What it does
   By *jumping twice*, the ring will gather winds strong enough to let you fly.  
-*This does use energy*.
+*This does use energy*.  
 *R clicking* will activate a magical wind storm around you that will push away mobs.  
 *Beware that this also requires energy*.
 
