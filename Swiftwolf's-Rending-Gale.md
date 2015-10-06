@@ -10,7 +10,7 @@ Beware that this ability will require EMC in the form of fuel.
 **Vanilla EMC = **  
 
 ### Crafting Recipe  
-![]()
+![SWRG](http://tekkititemhelp.weebly.com/uploads/1/4/1/0/14104994/1350410436.png)()
 
 ### What it does  
 
