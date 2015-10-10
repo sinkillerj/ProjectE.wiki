@@ -18,7 +18,7 @@ You manage to force Dark Matter into a wrapper around a furnace. The resulting e
 need new
 
 # **Red Matter Furnace**  
-![](http://i.imgur.com/0JxAflX.png)  
+![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Red%20Matter%20Furnace_zpsevmwj4se.png)  
 
 **Vanilla EMC = 2,514,952**  
 
