@@ -18,12 +18,12 @@ You manage to force Dark Matter into a wrapper around a furnace. The resulting e
 need new
 
 # **Red Matter Furnace**  
-![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Red%20Matter%20Furnace_zpsevmwj4se.png)  
+ 
 
 **Vanilla EMC = 2,514,952**  
 
 ### Crafting Recipe  
-need new
+![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Red%20Matter%20Furnace_zpsevmwj4se.png) 
 
 ### What it does  
 Wrapping Red Matter blocks partially around a Dark Matter Furnace seem to further boost the speed. The furnace smelts at about 6.5 operations per second.
