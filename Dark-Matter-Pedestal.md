@@ -4,7 +4,7 @@
 **Vanilla EMC = 2,564,096**  
 
 ### Crafting Recipe  
-![]()
+![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Dark%20Matter%20Pedestal_zpsnhcutdzs.png)
 
 Requires 4 x Red Matter, 5 x Dark Matter Block
 
