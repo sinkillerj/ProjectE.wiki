@@ -51,7 +51,7 @@ Transmutation Order Findings:
 **Vanilla EMC = 232,969**  
 
 ### Crafting Recipe  
-<need recipe shot>
+![](http://i430.photobucket.com/albums/qq28/hyakuseiya/EnergyCollector2_zpszcgfp4sk.png)
 
 ### What it does  
 Working a piece of dark matter into the reception plane and adding more hellish glowstone dust seem to improve the efficiency of the machine. It now **generates at 12 EMC per second at maximum speed, deteriorating at 0.75 EMC per light level lost. It holds 30,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
