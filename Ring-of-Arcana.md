@@ -1,4 +1,3 @@
 # **Ring of Arcana**  
-There are rumors of a immensely powerful magical ring, that possesses the capabilities of the four most powerful magical rings: Swiftwolf's Rending Gale, the Zero Ring, the Harvest Goddess Band, and the Ring of Ignition. Extensive research has shown that this ring has been lost, and there exist no more methods, at least for now, of recreating it...
-
-Perhaps one day, it will be rediscovered...
+One Ring to rule them all.
+The ring has the combined capabilities of Swift Wolf's Rending Gale, Harvest Goddess band, Ring of Ignition and Zero Ring combined. By fusing the rings together, you have compacted the amount of space. You are able to cycle through its modes and with the upgrade comes the requirement for energy to operate to disappear. Congratulations, you have created the ultimate ring. 
