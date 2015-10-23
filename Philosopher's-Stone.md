@@ -14,6 +14,8 @@ The Philosopher's Stone will also allow you to transmute dirt into sand and sand
 Charging it will affect a wider area.
 The Philosopher's  is a convenient tool in such that you can put items into it to craft items without the use of a crafting table.  
 
+Fun fact, The Philosopher's Stone cannot create the elixir of life much to contrary belief. 
+
 ####**Picture Key**  
 ** ** -  
 ![]()  
