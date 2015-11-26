@@ -1,7 +1,7 @@
 # **Catalytic Lens**  
 ![]()  
 
-**Vanilla EMC = **  
+**Vanilla EMC = 1,318,510**  
 
 ### Crafting Recipe  
 ![](http://i430.photobucket.com/albums/qq28/hyakuseiya/Catalytic%20Lens_zpszumyrtrt.png)
