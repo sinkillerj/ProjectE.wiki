@@ -1,21 +1,15 @@
-# **Philosopher's Stone**  
-![]()  
+# **Philosopher's Stone**
 
-**Vanilla EMC = 9,984**  
+![]()
+
+**Vanilla EMC = 9,984**
 
 ### Crafting
-![](http://i.imgur.com/WcCSPPx.png?1)
+
+![Philosopher's Stone recipe](http://i.imgur.com/WcCSPPx.png)
 
 ### What it does
-Mixing Glowstone Dust and Redstone dust around a diamond has created the legendary Philosopher's Stone  
-The gateway to alchemy its self.  
-Through crafting with the Philosopher's Stone, you have discovered that the intense heat created when crafting can allow you to smelt 7 dusts or ores with a catalyst (namely charcoal or coal).  
-The Philosopher's Stone will also allow you to transmute dirt into sand and sand into grass. stone can become cobblestone and likewise.
-Charging it will affect a wider area.
-The Philosopher's  is a convenient tool in such that you can put items into it to craft items without the use of a crafting table.  
 
-Fun fact, The Philosopher's Stone cannot create the elixir of life much to contrary belief. 
+Mixing glowstone dust and redstone dust around a diamond has created the legendary Philosopher's Stone, the gateway to alchemy itself. Through crafting with the Philosopher's Stone (**press C**), you have discovered that the intense heat created when crafting can allow you to smelt 7 dusts or ores with a catalyst (namely charcoal or coal).
 
-####**Picture Key**  
-** ** -  
-![]()  
+The Philosopher's Stone will also allow you to transmute dirt into sand and sand into grass. Stone can become cobblestone and likewise. Charging it (**press V to charge, shift-V to discharge**) will affect a wider area.
