@@ -1,7 +1,7 @@
 # **Red Matter**  
 ![]()  
 
-**Vanilla EMC = **  
+**Vanilla EMC = 466,944**  
 
 ### Crafting Recipe  
 ![]()
