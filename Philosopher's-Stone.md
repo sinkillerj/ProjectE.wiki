@@ -1,12 +1,12 @@
 # **Philosopher's Stone**
 
-![]()
+![Image](http://i.imgur.com/CZJSzVe.png)
 
 **Vanilla EMC = 9,984**
 
 ### Crafting
 
-![Philosopher's Stone recipe](http://i.imgur.com/WcCSPPx.png)
+![Recipe](http://i.imgur.com/WcCSPPx.png)
 
 ### What it does
 
