@@ -5,7 +5,7 @@ This configuration file is kind of special, because it is not automatically gene
 The file will be read and written whenever the EMC calculation occurs. This means, that you don't have to restart your game when you made changes: Executing one of the commands that trigger a recalculation is enough (Like: `reloadEMC`, `setEMC`, `removeEMC`).  
 **Warning: EMC calculation does not occur if you use the [pregenerate-option](#pregenerated-emc)!**
 
-As of now - ProjectE version `1.4.6` - the config file contains 3 main categories.
+Currently, the config file contains 3 main categories:
 
 ### Category: `enabledmappers` 
 This section controls which *Mappers* should be used for EMC Calculation. A *Mapper* is a piece of code that adds contributions to the EMC calculation system. As of now there are 7 Mappers included in ProjectE:
