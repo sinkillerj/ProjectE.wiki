@@ -31,6 +31,6 @@ By working in large quantities of the powerful red and dark matters, you manage 
 **Top Left Slot** - Item for the Energy Condenser to target.  
 **Blue Bar** - Progress of the chest to the target item.   
 **Number** - Current amount of EMC stored for the target item.  
-**Right Inventory** - Input to be consumed.   
-**Left Inventory** - Target output. Nothing will be consumed from this side.  
+**Left Inventory** - Input to be consumed.   
+**Right Inventory** - Target output. Nothing will be consumed from this side.  
 need new pic
