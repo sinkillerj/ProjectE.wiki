@@ -1,10 +1,10 @@
-####Basics
+#### Basics
 * [[Home]]
 * [[Configuring EMC Calculation]]
 * [[Contributor Guidelines]]
 * [[New Page Template]]
 
-####Alchemy
+#### Alchemy
 * [[Philosopher's Stone]]
 * [[Transmutation Table]]
 * [[Energy Collector|Energy Collectors]]
@@ -13,12 +13,12 @@
 * [[Alchemical Fuels]] ([[Blocks|Alchemical Fuel Blocks]])
 * [[Alchemical Tome]]
 
-####Utility
+#### Utility
 * [[Alchemical Chest]]
 * [[Alchemical Bag]]
 * [[Matter Furnaces]]
 
-####Tools
+#### Tools
 * [[Dark Matter Tools]]
 * [[Dark Matter Armor]]
 * [[Red Matter Tools]]
@@ -27,7 +27,7 @@
 * [[Red Matter Armor]]
 * [[Gem Armor]]
 
-####[[Magic Items|Item Matrix]]
+#### [[Magic Items|Item Matrix]]
 * [[Archangel Smite]]
 * [[Black Hole Band]]
 * [[Body Stone]]
@@ -53,7 +53,7 @@
 * [[Watch of Flowing Time]]
 * [[Zero Ring]]
 
-####Ingredients
+#### Ingredients
 * [[Dark Matter]] ([[Block|Matter Blocks]])
 * [[Red Matter]] ([[Block|Matter Blocks]])
 * [[Iron Band]]
