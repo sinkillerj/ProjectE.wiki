@@ -27,7 +27,7 @@ need new pic
 ### What it does 
 By working in large quantities of the powerful red and dark matters, you manage to dramatically speed up the construct. It now pulls items apart into EMC 64 at a time. It also now has a separate chamber to place transmuted items.
 
-####**Picture Key**  
+#### **Picture Key**  
 **Top Left Slot** - Item for the Energy Condenser to target.  
 **Blue Bar** - Progress of the chest to the target item.   
 **Number** - Current amount of EMC stored for the target item.  
