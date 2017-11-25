@@ -31,7 +31,7 @@ Transmutation Order Findings:
 * Mobius Fuel Block
 * Aeternalis Fuel Block
 
-####**Picture Key**  
+#### **Picture Key**  
 **Left Slots** - EMC fuel storage.  
 **Right Bottom Slot** - Current fuel to upgrade or charging Klein Star.  
 **Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
