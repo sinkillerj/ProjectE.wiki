@@ -11,7 +11,7 @@ Having mastered the conversion of items into other items via transmutation, you 
  
 You find that this first prototype you've made can **store about 100,000 EMC and transfer it at about 64 EMC per second**. The vibrations from the Energy seem to give a **1 EMC per second bonus whenever EMC flows**.
 
-####**Picture Key**  
+#### **Picture Key**  
 **Left Slots** - Items to burn into EMC.  
 **Middle Slot** - Item stack being burnt to EMC or Klein Star being emptied.   
 **Middle Blue Bar** - Progress bar until slot is empty or Klein Star is empty.  
@@ -30,7 +30,7 @@ You find that this first prototype you've made can **store about 100,000 EMC and
 ### What it does  
 You've improved your design by adding a piece of dark matter and another layer of insulation. The device can now **store 1,000,000 EMC and transfer 129 EMC per second**. It also seems to give a **bonus of 3 EMC per second when transferring EMC.**
 
-####**Picture Key**  
+#### **Picture Key**  
 **Left Slots** - Items to burn into EMC.  
 **Middle Slot** - Item stack being burnt to EMC or Klein Star being emptied.   
 **Middle Blue Bar** - Progress bar until slot is empty or Klein Star is empty.  
