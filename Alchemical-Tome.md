@@ -1,4 +1,4 @@
-# **Alchemical Tome**  
+# **Tome of Knowledge**  
 ![](http://i.imgur.com/TAE4xmc.png)  
 
 **Vanilla EMC = 50,332,242**  
