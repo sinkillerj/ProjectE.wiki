@@ -1,6 +1,5 @@
 # **Transmutation Table**
-
-![Transmutation Table](http://i.imgur.com/BH5iXN6.png)
+<img src="https://i.imgur.com/AEcNJ4U.png" height="200" width="200">
 
 **Vanilla EMC = 260**
 
@@ -17,6 +16,7 @@ However, as a side effect of this soul-binding, only one Alchemist can use the s
 There are rumors of a hidden [Alchemical Tome](https://github.com/sinkillerj/ProjectE/wiki/Alchemical-Tome) that will give complete knowledge of all transmutations to the table. This item is extremely rare and powerful...
 
 #### **Picture Key**
+<details><summary>Transmutation Table GUI</summary>
 
 **EMC** - Currently stored EMC. You can only store 1,073,741,824 EMC.  
 **Left Slots** - These are used for teaching the table items or charging Klein stars.  
@@ -24,3 +24,5 @@ There are rumors of a hidden [Alchemical Tome](https://github.com/sinkillerj/Pro
 **Right Inner Ring** - Shows the fuels that can be made from the EMC in the table.  
 **Right Center Slot** - Locks the highest EMC value shown to whatever item is placed in the slot.  
 **Fire Slot** - Burns the item put here into EMC. It also teaches the table the item if it has not been learned yet. You can use Shift+Click to put items in here faster.
+
+<img src="https://i.imgur.com/poqaA2J.png"></details>
