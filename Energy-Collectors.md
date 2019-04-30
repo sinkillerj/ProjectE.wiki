@@ -1,10 +1,10 @@
 # **Energy Collector MK1**  
-<need new pic>
+<img src="https://i.imgur.com/Wcnynr4.png" height="200" width="200">
 
 **Vanilla EMC = 82,953**  
 
 ### Crafting Recipe  
-<need new recipe pic>
+![](https://i.imgur.com/9bYAh3g.png)
 
 ### What it does  
 You wonder if there is a way to harness the most prevalent and constant energy in this world - light.
@@ -13,8 +13,8 @@ After several weeks of tinkering and lots of trips into that dreaded underworld 
 The sheer heat of the nether world seems to negate the need for light energy, as the Collector operates at full speed there, not that any Alchemist in their right mind would stay in the underworld long...
 
 The device also seems capable of focusing EMC into the powerful Klein Stars, when they are placed in the machine.
+<details><summary>Transmutation Order Findings</summary>
 
-Transmutation Order Findings:
 * Charcoal
 * Redstone
 * Coal
@@ -30,9 +30,12 @@ Transmutation Order Findings:
 * Aeternalis Fuel
 * Mobius Fuel Block
 * Aeternalis Fuel Block
+</details>
 
 #### **Picture Key**  
-**Left Slots** - EMC fuel storage.  
+<details><summary>Energy Collector GUI</summary>  
+
+**Left Slots** - EMC fuel storage. MK1: 8, MK2: 12, MK3: 16  
 **Right Bottom Slot** - Current fuel to upgrade or charging Klein Star.  
 **Right Middle Slot** - Fuel lock. (Nothing will go past this level)   
 **Right Top Slot** - Fuel output.  
@@ -42,28 +45,28 @@ Transmutation Order Findings:
 **Bottom Blue Bar** - How full the Klein Star is.  
 **Top Number** - Currently held EMC.  
 **Bottom Number** - Current Klein Star charge. (Only visible if a Klein Star is charging.)  
-![](http://i.imgur.com/Ka9NhN2.png)  
-
+![](https://i.imgur.com/gDf2XeG.png)  
+</details>  
 
 # **Energy Collector MK2**  
-<need new pic>
+<img src="https://i.imgur.com/NjFxOmk.png" height="200" width="200">
 
 **Vanilla EMC = 232,969**  
 
 ### Crafting Recipe  
-![](http://i430.photobucket.com/albums/qq28/hyakuseiya/EnergyCollector2_zpszcgfp4sk.png)
+![](https://i.imgur.com/t7PQGCV.png)
 
 ### What it does  
 Working a piece of dark matter into the reception plane and adding more hellish glowstone dust seem to improve the efficiency of the machine. It now **generates at 12 EMC per second at maximum speed, deteriorating at 0.75 EMC per light level lost. It holds 30,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
 
 
 # **Energy Collector MK3**  
-<Need new pic>
+<img src="https://i.imgur.com/c1ks7wb.png" height="200" width="200">
 
 **Vanilla EMC = 710,665**  
 
 ### Crafting Recipe  
-<Need new recipe shot>
+![](https://i.imgur.com/BjYrs18.png)
 
 ### What it does  
 Working a piece of fiery red matter into the reception plane and adding even more hellish glowstone dust seem to further improve the efficiency of the machine. It now **generates at 40 EMC per second at maximum speed, deteriorating at 2.5 EMC per light level lost. It holds 60,000 EMC.** The glowstone has also expanded the container, allowing for more storage space.
