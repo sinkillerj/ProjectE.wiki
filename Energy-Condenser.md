@@ -1,5 +1,5 @@
 # **Energy Condenser (MK1)**
-<img src="https://i.imgur.com/YxvFgU4.png" height="100" width="100">
+<img src="https://i.imgur.com/YxvFgU4.png" height="200" width="200">
 
 **Vanilla EMC = 42,010**  
 
