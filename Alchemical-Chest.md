@@ -1,11 +1,11 @@
 # **Alchemical Chest**
 
-![The Alchemical Chest](http://i.imgur.com/q9VuboD.png)  
+<img src="https://i.imgur.com/3OGBBLz.png" width="200" height="200">  
 
-**Vanilla EMC = 8,987**  
+**Vanilla EMC = 8,986**  
 
 ### Crafting Recipe  
-![The crafting recipe](http://i.gyazo.com/78e4cd41f293b2d862f1e9c52d15605d.png)  
+![The crafting recipe](https://i.imgur.com/gMEEtRi.png)  
 
 ### What it does
 A practicing alchemist is always busy conducting new experiments. Having found the wooden chests provided by the powers that be unsuitable, you develop a new Alchemical Chest, capable of storing 104 stacks of items, compared to the double wooden chest's 72 stacks. The Covalence Dust sprinkled on the lid also gives the chest weak magical power, allowing certain magical items to produce an effect when placed in the Chest.
