@@ -7,7 +7,7 @@ Helmet | Chestplate | Leggings | Boots
 |:-:|:-:|:-:|:-:|
 696,320 | 1,114,112 | 974,848 | 557,056
 
-### Crafting Recipe  
+### Crafting Recipes  
 
 <details><summary>Click to show</summary>
 
