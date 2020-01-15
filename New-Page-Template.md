@@ -5,6 +5,8 @@ Copy-paste template below from edit mode.
 # ** **  
 ![]()  
 
+**Vanilla EMC = **  
+
 ### Crafting Recipe  
 ![]()
 
