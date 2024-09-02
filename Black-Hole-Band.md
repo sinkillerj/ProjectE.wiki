@@ -10,8 +10,6 @@
 </tr>
 </table>
 
-The Black Hole Band gathers nearby dropped entities when activated. Press G to activate, and the pull of a localized black hole will pull items from up to 7 blocks away into the player's inventory. The Black Hole Band requires no EMC to use.
-
 **Vanilla EMC = 280,648**  
 
 ### Crafting Recipe  
@@ -32,3 +30,6 @@ The Black Hole Band gathers nearby dropped entities when activated. Press G to a
 <td><img src="https://minecraft.wiki/images/Invicon_String.png?b6e8d" alt="String" width=32 /></td>
 </tr>
 </table>
+
+### What it does  
+Dark Matter is intriguing... you have heard of its effects from your distant acquaintances the "scientists", but you the alchemist possess the ability to create and control it. By placing the dark matter around an Iron Band and fixing it in place using Spider's Silk, you have created a ring that, when triggered (**press G**), allows the Dark Matter to resonate and pull nearby items toward you. No doubt this will be useful when mining and building. It only seems to work in alchemical spaces infused with magic, such as an Alchemical Bag or Chest, or your body itself
