@@ -1,10 +1,27 @@
 # **Tome of Knowledge**  
-![](http://i.imgur.com/TAE4xmc.png)  
+<img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/tome.png" alt="Tome of Knowledge" width=32 />
 
-**Vanilla EMC = 50,332,242**  
+**Vanilla EMC = 50,332,242**<br/>
+**Full Klein Star EMC = 152,732,242**
 
 ### Crafting Recipe  
-![](http://i.gyazo.com/85d7c050da8a664df6e071ea1fa577b3.png)
+<table>
+<tr>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></td>
+<td><img src="https://minecraft.wiki/images/Invicon_Book.png?243d1" alt="Book" width=32 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></td>
+</tr>
+<tr>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></td>
+<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></td>
+</tr>
+</table>
 
 
 ### What it does  
