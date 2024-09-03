@@ -1,2 +1,1 @@
-The Alchemical Tome has been renamed. It's now the "Tome of Knowledge".
-Open that page for information.
+The Alchemical Tome has been renamed to the [[Tome of Knowledge]].
