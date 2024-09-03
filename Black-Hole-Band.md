@@ -20,9 +20,9 @@
 <td><a href="https://minecraft.wiki/w/String"><img src="https://minecraft.wiki/images/Invicon_String.png?b6e8d" alt="String" width=32 /></a></td>
 </tr>
 <tr>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/mc1.20.x/src/main/resources/assets/projecte/textures/item/matter/dark.png" alt="Iron Band" width=32 /></a></td>
+<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/mc1.20.x/src/main/resources/assets/projecte/textures/item/matter/dark.png" alt="Dark Matter" width=32 /></a></td>
 <td><a href="Iron-Band"><img src="https://github.com/sinkillerj/ProjectE/blob/mc1.20.x/src/main/resources/assets/projecte/textures/item/rings/iron_band.png" alt="Iron Band" width=32 /></a></td>
-<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/mc1.20.x/src/main/resources/assets/projecte/textures/item/matter/dark.png" alt="Iron Band" width=32 /></a></td>
+<td><a href="Dark-Matter"><img src="https://github.com/sinkillerj/ProjectE/blob/mc1.20.x/src/main/resources/assets/projecte/textures/item/matter/dark.png" alt="Dark Matter" width=32 /></a></td>
 </tr>
 <tr>
 <td><a href="https://minecraft.wiki/w/String"><img src="https://minecraft.wiki/images/Invicon_String.png?b6e8d" alt="String" width=32 /></a></td>
