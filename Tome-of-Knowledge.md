@@ -7,19 +7,19 @@
 ### Crafting Recipe  
 <table>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></a></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></a></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></a></td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></td>
-<td><img src="https://minecraft.wiki/images/Invicon_Book.png?243d1" alt="Book" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></td>
+<td><a href="../Klien-Star"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></a></td>
+<td><a href="https://minecraft.wiki/w/Book"><img src="https://minecraft.wiki/images/Invicon_Book.png?243d1" alt="Book" width=32 /></a></a></td>
+<td><a href="../Klien-Star"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png" alt="Klein Star Omega" width=32 /></a></td>
 </tr>
 <tr>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></td>
-<td><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/low.png" alt="Low Covalence Dust" width=32 /></a></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/medium.png" alt="Medium Covalence Dust" width=32 /></a></td>
+<td><a href="../Covalence-Dust"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/covalence_dust/high.png" alt="High Covalence Dust" width=32 /></a></td>
 </tr>
 </table>
 
