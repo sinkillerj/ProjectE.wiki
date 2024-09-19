@@ -1,19 +1,88 @@
-# **Red Matter Armor**  
-![](https://i.imgur.com/ijIcH2y.png)  
+Item | Name | Vanilla<br />EMC
+-----|------|----:
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/head.png?raw=true"  alt="Red Matter Helmet"     /> | Red Matter Helmet     | 3,031,040
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/chest.png?raw=true" alt="Red Matter Chestplate" /> | Red Matter Chestplate | 4,849,664
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/legs.png?raw=true"  alt="Red Matter Leggings"   /> | Red Matter Leggings   | 4,243,456
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/feet.png?raw=true"  alt="Red Matter Boots"      /> | Red Matter Boots      | 2,424,832
 
-**Vanilla EMC Values**  
+### Crafting Recipes
 
-Helmet | Chestplate | Leggings | Boots  
-|:-:|:-:|:-:|:-:|
-3,031,040 | 4,849,664 | 4,243,456 | 2,424,832
+<table>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/head.png?raw=true" alt="Red Matter Helmet" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+</table>
 
-### Crafting Recipes  
+<table>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/chest.png?raw=true" alt="Red Matter Chestplate" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+</table>
 
-<details><summary>Click to show</summary>
+<table>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/legs.png?raw=true" alt="Red Matter Leggings" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+</table>
 
-![](https://i.imgur.com/cFferlt.png) ![](https://i.imgur.com/oV6i9qs.png)
-![](https://i.imgur.com/L58IiAe.png) ![](https://i.imgur.com/LgTJcyo.png)
-</details>
+<table>
+<tr height="48px">
+<td></td>
+<td width="58px"></td>
+<td></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/feet.png?raw=true" alt="Red Matter Boots" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+</tr>
+</table>
 
-### What it does
-Realizing that even with the dark matter armor, you can still take a noticeable amount of damage when things start getting hairy. You decide to try throwing some red matter at the problem like any good alchemist, and find that this new Red Matter Armor blocks so much incoming damage you can't even feel anything apart from the actual kinetic energy pushing you around. But... Maybe you can go even one step further?
+## What it does
+
+Realizing that even with the red matter armor, you can still take a noticeable amount of damage when things start getting hairy. You decide to try throwing some red matter at the problem like any good alchemist, and find that this new Red Matter Armor blocks so much incoming damage you can't even feel anything apart from the actual kinetic energy pushing you around. But... Maybe you can go even one step further?
