@@ -24,4 +24,4 @@
 
 ## What it does
 
-Using the power of [[Red Matter]] to combine the functions of the Red Matter Shears, Red Matter Axe, Red Matter Sword, and Red Matter Hoe into a single tool. The sword function provides the most powerful melee strike of any weapon yet discovered by alchemists. The axe function when charged can fell a large tree in one chop (right click). The hoe function will till a large area when fully charged in a single pass (right click). The shears will harvest a large number of leaves or wool from many adjacent sheep.
+Using the power of [[Red Matter]] to combine the functions of the Red Matter Shears, Red Matter Axe, Red Matter Sword, and Red Matter Hoe into a single tool. The sword function provides the most powerful melee strike of any weapon yet discovered by alchemists. The axe function when charged turn a whole tree into [stripped logs](https://minecraft.wiki/w/Stripped_Log) in one action (right click). The hoe function will till a large area when fully charged in a single pass (right click). The shears will harvest a large number of leaves or wool from many adjacent sheep.
