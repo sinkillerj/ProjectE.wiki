@@ -1,17 +1,69 @@
-# **Alchemical Fuel Blocks**
+Item                                                                           | Name                  | EMC Value | Burn time<br />(sec\|ticks)
+-------------------------------------------------------------------------------|-----------------------|----------:|---------------------------:
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/alchemical_block.png" alt="Alchemical Coal Block" /> | Alchemical Coal Block |     4,608 |          2,880<br /> 57,600
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/mobius_block.png" alt="Mobius Fuel Block" />         | Mobius Fuel Block     |    18,432 |         11,520<br />230,400
+<img width=48 src="https://github.com/vilkarn/ProjectE/wiki/Images/aeternalis_block.png" alt="Aeternalis Fuel Block" /> | Aeternalis Fuel Block |    73,728 |         46,080<br />921,600
 
-![](http://i.gyazo.com/45e26c9662046caf9ddba9f13ed4f3cb.png)
+## Crafting recipes
 
-### Crafting recipes
-![](http://i.gyazo.com/4e85c619e857404b0618753de2d2d510.png)
-![](http://i.gyazo.com/5441a0740d11651288d01ea533d8923f.png)
-![](http://i.gyazo.com/4d10ac793b57e237d448bae3cee69436.png)
+<table>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/alchemical_block.png" alt="Alchemical Coal Block" /></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/alchemical_coal.png?raw=true" alt="Alchemical Coal" /></a></td>
+</tr>
+</table>
 
-### What it does
+<table>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/mobius_block.png" alt="Mobius Fuel Block" /></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/mobius.png?raw=true" alt="Mobius Fuel" /></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/vilkarn/ProjectE/wiki/Images/aeternalis_block.png" alt="Aeternalis Fuel Block" /></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+</tr>
+<tr>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
+</tr>
+</table>
+
+
+## What it does
+
 Like mundane coal found in the world, the Alchemical Fuels can also be crafted together for convenience and decoration.
-
-Item | EMC Value | Burn time (ticks) | Items Smelted (Vanilla Furnace)
-|----------|:------:|:-------:|:-----:|
-Alchemical Coal Block | 4608 | 57600 | 280 items
-Mobius Fuel Block | 18432 | 230400 | 1152 items
-Aeternalis Fuel Block | 73728 | 921600 | 4608 items
