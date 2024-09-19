@@ -9,7 +9,7 @@ Copy-paste template below from edit mode.
 
 ## Crafting Recipe
 
-<!-- Image or table of the receipe for the item if applicable -->
+<!-- Image or table of the recipe for the item if applicable -->
 
 ## What it does
 ```
