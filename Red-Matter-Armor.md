@@ -8,28 +8,28 @@ Item | Name | Vanilla<br />EMC
 ### Crafting Recipes
 
 <table>
-<tr height="48px">
-<td></td>
-<td></td>
-<td></td>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 <td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/head.png?raw=true" alt="Red Matter Helmet" /></td>
 </tr>
 <tr>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><a href="Dark-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/head.png?raw=true" alt="Dark Matter Helmet" /></a></td>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 </tr>
-<tr>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<tr height="48px">
 <td></td>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
 <table>
 <tr>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
-<td></td>
+<td><a href="Dark-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/chest.png?raw=true" alt="Dark Matter Chestplate" /></a></td>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 <td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/chest.png?raw=true" alt="Red Matter Chestplate" /></td>
 </tr>
@@ -54,7 +54,7 @@ Item | Name | Vanilla<br />EMC
 </tr>
 <tr>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
-<td></td>
+<td><a href="Dark-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/legs.png?raw=true" alt="Dark Matter Leggings" /></a></td>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 </tr>
 <tr>
@@ -65,10 +65,10 @@ Item | Name | Vanilla<br />EMC
 </table>
 
 <table>
-<tr height="48px">
-<td></td>
-<td width="58px"></td>
-<td></td>
+<tr>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td><a href="Dark-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/dm_armor/feet.png?raw=true" alt="Dark Matter Boots" /></a></td>
+<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 <td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/feet.png?raw=true" alt="Red Matter Boots" /></td>
 </tr>
 <tr>
@@ -76,10 +76,10 @@ Item | Name | Vanilla<br />EMC
 <td></td>
 <td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
 </tr>
-<tr>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<tr height="48px">
 <td></td>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/matter/red.png?raw=true" alt="Red Matter" /></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
