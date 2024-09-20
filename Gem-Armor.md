@@ -1,65 +1,88 @@
-# **Gem Armor**  
-![](https://i.imgur.com/1jtQQMP.png)  
+Item | Name | Vanilla<br />EMC | Abilities
+-----|------|----------------: | ---------
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/head.png?raw=true"  alt="Abyss Helmet"    /> | Abyss Helmet    | 29,133,920 | Grants underwater breathing and night vision (shift+X).
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/chest.png?raw=true" alt="Infernal Armor"  /> | Infernal Armor  | 30,950,330 | Grants immunity to fire and lava.
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/legs.png?raw=true"  alt="Gravity Greaves" /> | Gravity Greaves | 30,258,440 | Pulls you to the earth with great speed and repels mobs (shift).
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/feet.png?raw=true"  alt="Hurricane Boots" /> | Hurricane Boots | 28,709,248 | Faster movement, slow falling, and immunity to fall damage. Fly without spending EMC like [Ring of Arcana] (double space).  Short flight boosts (hold space).  Step assist to scale elevation without jumping (X).
 
-**Vanilla EMC Values**
+### Crafting Recipes
 
-Helmet | Chestplate | Leggings | Boots  
-|:-:|:-:|:-:|:-:|
-29,133,920 | 30,950,330 | 30,258,440 | 28,709,248
+<table>
+<tr>
+<td><a href="Red-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/head.png?raw=true" alt="Red Matter Helmet" /></a></td>
+<td><a href="Evertide-Amulet"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/evertide_amulet.png?raw=true" alt="Evertide Amulet" /></a></td>
+<td><a href="Soul-Stone"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/soul_stone_off.png?raw=true" alt="Soul Stone" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/head.png?raw=true" alt="Abyss Helmet" /></td>
+</tr>
+<tr>
+<td><a href="Klien-Star"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" /></a></td>
+<td></td>
+<td></td>
+</tr>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
-### Crafting Recipes  
+<table>
+<tr>
+<td><a href="Red-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/chest.png?raw=true" alt="Red Matter Helmet" /></a></td>
+<td><a href="Volcanite-Amulet"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/volcanite_amulet.png?raw=true" alt="Volcanite Amulet" /></a></td>
+<td><a href="Body-Stone"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/chest.png?raw=true" alt="Infernal Armor" /></td>
+</tr>
+<tr>
+<td><a href="Klien-Star"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" /></a></td>
+<td></td>
+<td></td>
+</tr>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
-<details><summary>Click to show</summary>
+<table>
+<tr>
+<td><a href="Red-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/legs.png?raw=true" alt="Red Matter Helmet" /></a></td>
+<td><a href="Black-Hole-Band"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/black_hole_off.png?raw=true" alt="Disabled Black Hole Band" /></a></td>
+<td width="58px"></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/legs.png?raw=true" alt="Gravity Greaves" /></td>
+</tr>
+<tr>
+<td><a href="Klien-Star"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" /></a></td>
+<td></td>
+<td></td>
+</tr>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
+<table>
+<tr>
+<td><a href="Red-Matter-Armor"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rm_armor/feet.png?raw=true" alt="Red Matter Helmet" /></a></td>
+<td><a href="Swiftwolf's-Rending-Gale"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/swrg_off.png?raw=true" alt="Swiftwolf's Rending Gale" /></a></td>
+<td><a href="Swiftwolf's-Rending-Gale"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/swrg_off.png?raw=true" alt="Swiftwolf's Rending Gale" /></a></td>
+<td rowspan=3><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/feet.png?raw=true" alt="Hurricane Boots" /></td>
+</tr>
+<tr>
+<td><a href="Klien-Star"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/stars/klein_star_6.png?raw=true" alt="Klein Star Omega" /></a></td>
+<td></td>
+<td></td>
+</tr>
+<tr height="48px">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
-![](https://i.imgur.com/abErjRU.png) ![](https://i.imgur.com/VfpYtCg.png)
-![](https://i.imgur.com/X8S8Fsv.png) ![](https://i.imgur.com/zKzfbyC.png)
-</details>
+## What it does
 
-
-***
- 
-# **Gem Helmet**  
-<img src="https://i.imgur.com/rmoRIp9.png" title="Gem Helmet" height="200" width="200">
-
-**Vanilla EMC = 29,133,920**  
-
-### Crafting Recipe  
-![](https://i.imgur.com/abErjRU.png)
-
-### What it does  
-
-
-***
- 
-# **Gem Chestplate**  
-<img src="https://i.imgur.com/Ax8LCt5.png" title="Gem Chestplate" height="200" width="200">
-
-**Vanilla EMC = 30,950,330**  
-
-### Crafting Recipe  
-![](https://i.imgur.com/VfpYtCg.png)
-
-### What it does  
-
-***
-  
-# **Gem Leggings**  
-<img src="https://i.imgur.com/6aRLM3G.png" title="Gem Leggings" height="200" width="200"> 
-
-**Vanilla EMC = 30,258,440**  
-
-### Crafting Recipe  
-![](https://i.imgur.com/X8S8Fsv.png)
-
-### What it does  
-
-# **Gem Boots**  
-<img src="https://i.imgur.com/CGW9UxM.png" title="Gem Boots" height="200" width="200">
-
-**Vanilla EMC = 28,709,248**  
-
-### Crafting Recipe  
-![](https://i.imgur.com/zKzfbyC.png)
-
-### What it does  
+Combining the protective power of the [Red Matter Armor] with the mystical powers of the rings, amulets, stones, and [Klein Star|Klein Stars] to make the ultimate in alchemical protection. This new set of armor grants abilities beyond the sum of the parts.
