@@ -1,7 +1,7 @@
 Item | Name | Vanilla<br />EMC | Abilities
 -----|------|----------------: | ---------
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/head.png?raw=true"  alt="Abyss Helmet"    /> | Abyss Helmet    | 29,133,920 | Grants underwater breathing and night vision (shift+X).
-<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/chest.png?raw=true" alt="Infernal Armor"  /> | Infernal Armor  | 30,950,330 | Grants immunity to fire and lava.
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/head.png?raw=true"  alt="Abyss Helmet"    /> | Abyss Helmet    | 29,133,920 | Restores health, provides underwater breathing, and permanent night vision (shift+X).
+<img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/chest.png?raw=true" alt="Infernal Armor"  /> | Infernal Armor  | 30,950,330 | Grants immunity to fire and lava and replenishes hunger.
 <img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/legs.png?raw=true"  alt="Gravity Greaves" /> | Gravity Greaves | 30,258,440 | Pulls you to the earth with great speed and repels mobs (shift).
 <img width=48 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/gem_armor/feet.png?raw=true"  alt="Hurricane Boots" /> | Hurricane Boots | 28,709,248 | Faster movement, slow falling, and immunity to fall damage. Fly without spending EMC like [Ring of Arcana] (double space).  Short flight boosts (hold space).  Step assist to scale elevation without jumping (X).
 
