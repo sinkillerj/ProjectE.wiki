@@ -7,8 +7,7 @@
 
 <table>
 <tr>
-<td><a href="Alchemical-Fuels"><img src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true"
-alt="Aeternalis Fuel" width=32 /></a></td>
+<td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 <td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 <td><a href="Alchemical-Fuels"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/fuels/aeternalis.png?raw=true" alt="Aeternalis Fuel" /></a></td>
 </tr>
