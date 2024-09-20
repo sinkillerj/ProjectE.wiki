@@ -15,8 +15,8 @@
 
 <table>
 <tr>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/soul_stone_off.png?raw=true" alt="Disabled Soul Stone" /></td>
-<td><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Disabled Body Stone" /></td>
+<td><a href="Soul-Stone"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/soul_stone_off.png?raw=true" alt="Soul Stone" /></a></td>
+<td><a href="Body-Stone"><img width=32 src="https://github.com/sinkillerj/ProjectE/blob/master/src/main/resources/assets/projecte/textures/items/rings/body_stone_off.png?raw=true" alt="Body Stone" /></a></td>
 <td width="58px"></td>
 </tr>
 <tr height="48px">
