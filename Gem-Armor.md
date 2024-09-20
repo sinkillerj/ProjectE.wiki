@@ -85,4 +85,4 @@ Item | Name | Vanilla<br />EMC | Abilities
 
 ## What it does
 
-Combining the protective power of the [Red Matter Armor] with the mystical powers of the rings, amulets, stones, and [Klein Star|Klein Stars] to make the ultimate in alchemical protection. This new set of armor grants abilities beyond the sum of the parts.
+Combining the protective power of the [[Red Matter Armor]] with the mystical powers of the [[Swiftwolf's Rending Gale]] and [[Black Hole Band]] rings; [[Evertide Amulet]] and [[Volcanite Amulet]] amulets; [[Body Stone]] and [[Soul Stone]] stones; and [[Klein Star Omegas|Klein Star]] to make the ultimate in alchemical protection. This new set of armor grants abilities beyond the sum of the parts.
