@@ -41,7 +41,7 @@
 
 ## What it does
 
-Imbuing the power of storm into a ring using [[Dark Matter] and feathers. Swiftwolf's Rending Gale has multiple uses:
+Imbuing the power of storm into a ring using [[Dark Matter]] and feathers. Swiftwolf's Rending Gale has multiple uses:
 
 * In the hot bar grants the power of flight when activated (double space) [costs EMC]
 * Protects against fall damage when in hot bar
